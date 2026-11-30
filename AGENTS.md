@@ -3,8 +3,8 @@
 ## Release v1.4.5 metadata refresh (2026-11-29)
 
 - Publishes from `main` on GitHub Pages to `download.bingwaflash.co.ke`.
-- The verified v45 asset is `18,381,878` bytes (`17.5 MB` / `17.5 MiB` rounded to one decimal), SHA-256 `9806fb03c20ab992d307b423cf6c72ec00439fa761d2ab31e90513395ec599de`, certificate SHA-256 `68c97236e1d977620d48c75c8f40b1c66facfbe6cfe5576e61f0385f94bfb4d9`.
-- `index.html` appends `?build=9806fb03c20ab992` to both APK installer buttons and displays matching size/checksum. `README.md` documents the exact bytes and hash.
+- The verified v45 asset is `18,381,878` bytes (`17.5 MB` / `17.5 MiB` rounded to one decimal), SHA-256 `f5a0ce35d42cc2e38e68603f64423bf80a0096bf7db566faaf5366f3c9f76978`, certificate SHA-256 `68c97236e1d977620d48c75c8f40b1c66facfbe6cfe5576e61f0385f94bfb4d9`.
+- `index.html` appends `?build=f5a0ce35d42cc2e3` to both APK installer buttons and displays matching size/checksum. `README.md` documents the exact bytes and hash.
 - Run `node --test tests/download-metadata.test.mjs` after touching release metadata.
 - Release notes cover Offer Mixer & named bundles, native Manage Portal device plans & coalesced checks, redesigned USSD Mapping & direct recovery/Stop drain, expanded Marketer limits & Custom Offer Triggers / Masking Auto Reply / Reversal Settings, and app-wide popup, drawer, and save-bar polish.
 

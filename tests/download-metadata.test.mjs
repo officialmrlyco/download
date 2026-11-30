@@ -4,8 +4,8 @@ import { readFile } from 'node:fs/promises';
 import test from 'node:test';
 
 const root = new URL('../', import.meta.url);
-const apkUrl = 'https://github.com/officialmrlyco/BingwaFlashApp/releases/download/v45/BingwaFlash_v1.4.5.apk?build=9806fb03c20ab992';
-const sha256 = '9806fb03c20ab992d307b423cf6c72ec00439fa761d2ab31e90513395ec599de';
+const apkUrl = 'https://github.com/officialmrlyco/BingwaFlashApp/releases/download/v45/BingwaFlash_v1.4.5.apk?build=f5a0ce35d42cc2e3';
+const sha256 = 'f5a0ce35d42cc2e38e68603f64423bf80a0096bf7db566faaf5366f3c9f76978';
 
 test('all installer links and visible integrity details match the verified v45 asset', async () => {
   const [html, readme] = await Promise.all([
