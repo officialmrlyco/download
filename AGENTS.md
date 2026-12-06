@@ -1,5 +1,13 @@
 # Download website handoff
 
+## Release v1.4.6 metadata refresh (2026-12-06)
+
+- Publishes from `main` on GitHub Pages to `download.bingwaflash.co.ke`.
+- The verified v46 asset is `18,480,246` bytes (`17.6 MB` / `17.6 MiB` rounded to one decimal), SHA-256 `493a67b95b849ca424f7773234391902eaf5f1f0dab3addfd42d6ed7feb57417`, certificate SHA-256 `68c97236e1d977620d48c75c8f40b1c66facfbe6cfe5576e61f0385f94bfb4d9`.
+- `index.html` appends `?build=493a67b95b849ca4` to both APK installer buttons and displays matching size/checksum. `README.md` documents the exact bytes and hash.
+- Run `node --test tests/download-metadata.test.mjs` after touching release metadata.
+- Release notes cover Official Offers Catalog & smart updates, restored Commission dashboard & Safaricom weekly SMS tracking, M-PESA Reversals UI refresh, USSD Scheduler & Mapping Failure diagnostics, and EngageBot / SiteLink free-mode badge / token reset recovery fixes.
+
 ## Release v1.4.5 metadata refresh (2026-11-29)
 
 - Publishes from `main` on GitHub Pages to `download.bingwaflash.co.ke`.
