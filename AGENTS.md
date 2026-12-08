@@ -1,5 +1,13 @@
 # Download website handoff
 
+## Release v1.4.7 metadata refresh (2026-12-08)
+
+- Publishes from `main` on GitHub Pages to `download.bingwaflash.co.ke`.
+- The verified v47 asset is `11,188,157` bytes (`10.7 MB` / `10.7 MiB` rounded to one decimal), SHA-256 `a211ede01980ed69586078b254e4b27098ffef4f17ac611f1bddfc23b76e75e6`, certificate SHA-256 `68c97236e1d977620d48c75c8f40b1c66facfbe6cfe5576e61f0385f94bfb4d9`.
+- `index.html` appends `?build=a211ede01980ed69` to both APK installer buttons and displays matching size/checksum. `README.md` documents the exact bytes and hash.
+- Run `node --test tests/download-metadata.test.mjs` after touching release metadata.
+- Release notes cover Full Encrypted Account Backup (`.bfb` + `BingwaFlash/` root folders), per-blocker Configurable Hold Recovery (Ask First vs Auto-Queue), Bingwa Sokoni same-day repeat routing & `ANY`/`ALL` SMS verification, Marketer built-in 5–10s SMS pacing cooldown, optional Advanced catalog mapping, offline Automation re-enable, and R8 APK size reduction (~40% smaller).
+
 ## Release v1.4.6 metadata refresh (2026-12-06)
 
 - Publishes from `main` on GitHub Pages to `download.bingwaflash.co.ke`.

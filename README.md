@@ -2,7 +2,7 @@
 
 This repository publishes the direct installer page for `download.bingwaflash.co.ke`.
 
-Current release: Bingwa Flash `v1.4.6` (Build `46`). The installer buttons point to the mutable GitHub release asset tagged `v46` with a build-specific cache key. Its verified size is `18,480,246` bytes and SHA-256 is `493a67b95b849ca424f7773234391902eaf5f1f0dab3addfd42d6ed7feb57417`. Release immutability is intentionally disabled so the same asset name and URL can be replaced after a corrected build is verified.
+Current release: Bingwa Flash `v1.4.7` (Build `47`). The installer buttons point to the mutable GitHub release asset tagged `v47` with a build-specific cache key. Its verified size is `11,188,157` bytes and SHA-256 is `a211ede01980ed69586078b254e4b27098ffef4f17ac611f1bddfc23b76e75e6`. Release immutability is intentionally disabled so the same asset name and URL can be replaced after a corrected build is verified.
 
 The page intentionally uses `noindex` meta tags instead of a blocking `robots.txt` rule. Search crawlers must be able to fetch the page before they can remove it from search results.
 
