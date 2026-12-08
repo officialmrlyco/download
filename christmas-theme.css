@@ -1,0 +1,186 @@
+/*
+ * Seasonal Christmas & Winter Ice theme for download.bingwaflash.co.ke.
+ * Scoped under html[data-season="christmas"] so the holiday look can be
+ * disabled cleanly with a single flag in christmas-theme.js.
+ */
+
+html[data-season="christmas"] {
+  --xmas-red: #dc2626;
+  --xmas-gold: #eab308;
+  --xmas-evergreen: #15a76c;
+}
+
+html[data-season="christmas"][data-theme="dark"] {
+  --xmas-ice: #bae6fd;
+  --xmas-ice-strong: #7dd3fc;
+  --xmas-ice-soft: rgba(186, 230, 253, 0.14);
+  --xmas-ice-border: rgba(186, 230, 253, 0.28);
+  --xmas-ice-glow: rgba(125, 211, 252, 0.18);
+  --xmas-frost-bg: linear-gradient(180deg, rgba(186, 230, 253, 0.08) 0%, rgba(14, 20, 16, 0) 58%);
+  --xmas-backdrop-grad: radial-gradient(ellipse 85% 42% at 50% -6%, rgba(125, 211, 252, 0.15) 0%, rgba(21, 167, 108, 0.07) 42%, transparent 76%);
+  --xmas-icicle-fill: rgba(224, 242, 254, 0.28);
+  --xmas-icicle-stroke: rgba(186, 230, 253, 0.45);
+}
+
+html[data-season="christmas"][data-theme="light"] {
+  --xmas-ice: #0284c7;
+  --xmas-ice-strong: #0369a1;
+  --xmas-ice-soft: rgba(14, 165, 233, 0.11);
+  --xmas-ice-border: rgba(14, 165, 233, 0.34);
+  --xmas-ice-glow: rgba(14, 165, 233, 0.14);
+  --xmas-frost-bg: linear-gradient(180deg, rgba(224, 242, 254, 0.6) 0%, rgba(251, 252, 251, 0) 56%);
+  --xmas-backdrop-grad: radial-gradient(ellipse 85% 42% at 50% -6%, rgba(56, 189, 248, 0.18) 0%, rgba(21, 167, 108, 0.06) 45%, transparent 78%);
+  --xmas-icicle-fill: rgba(14, 165, 233, 0.16);
+  --xmas-icicle-stroke: rgba(2, 132, 199, 0.36);
+}
+
+/* Keep page content above the ambient backdrop while preserving modal z-indexes. */
+html[data-season="christmas"] main,
+html[data-season="christmas"] footer {
+  position: relative;
+  z-index: 1;
+}
+
+.bf-xmas-backdrop {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+  background: var(--xmas-backdrop-grad);
+}
+
+/* Full-viewport snow & ice layer positioned below sticky header (50) and video modal (90). */
+#bf-snow-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 45;
+}
+
+/* Frosted icicles & holiday fairy-lights beneath sticky site header. */
+.bf-xmas-garland {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  height: 18px;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 2;
+}
+
+.bf-xmas-icicles {
+  display: block;
+  width: 100%;
+  height: 14px;
+}
+
+.bf-xmas-icicles path {
+  fill: var(--xmas-icicle-fill);
+  stroke: var(--xmas-icicle-stroke);
+  stroke-width: 1;
+}
+
+.bf-xmas-lights {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 10px;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  padding: 0 12px;
+}
+
+.bf-xmas-bulb {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  margin-top: 1px;
+  opacity: 0.88;
+  animation: bfXmasTwinkle 2.8s ease-in-out infinite;
+}
+
+.bf-xmas-bulb--ice {
+  background: #38bdf8;
+  box-shadow: 0 0 6px rgba(56, 189, 248, 0.75);
+}
+
+.bf-xmas-bulb--gold {
+  background: #facc15;
+  box-shadow: 0 0 6px rgba(250, 204, 21, 0.75);
+  animation-delay: 0.7s;
+}
+
+.bf-xmas-bulb--red {
+  background: #ef4444;
+  box-shadow: 0 0 6px rgba(239, 68, 68, 0.75);
+  animation-delay: 1.4s;
+}
+
+.bf-xmas-bulb--green {
+  background: #22c55e;
+  box-shadow: 0 0 6px rgba(34, 197, 94, 0.75);
+  animation-delay: 2.1s;
+}
+
+@keyframes bfXmasTwinkle {
+  0%, 100% { opacity: 0.45; transform: scale(0.92); }
+  50% { opacity: 1; transform: scale(1.15); }
+}
+
+/* Frosted winter borders & soft snow highlights across download & tutorial cards. */
+html[data-season="christmas"] .site-header {
+  border-bottom-color: var(--xmas-ice-border);
+}
+
+html[data-season="christmas"] .eyebrow {
+  border-color: var(--xmas-ice-border);
+  box-shadow: 0 0 18px var(--xmas-ice-glow);
+}
+
+html[data-season="christmas"] .stats-box,
+html[data-season="christmas"] .quick-card,
+html[data-season="christmas"] .release-card,
+html[data-season="christmas"] .side-card,
+html[data-season="christmas"] .tutorial-card,
+html[data-season="christmas"] .contact-card,
+html[data-season="christmas"] .search-panel {
+  border-color: var(--xmas-ice-border);
+}
+
+html[data-season="christmas"] .release-card,
+html[data-season="christmas"] .side-card {
+  background-image: var(--xmas-frost-bg);
+}
+
+html[data-season="christmas"] .release-strip {
+  border-bottom-color: var(--xmas-ice-border);
+}
+
+html[data-season="christmas"] .quick-card:hover,
+html[data-season="christmas"] .tutorial-card:hover,
+html[data-season="christmas"] .contact-card:hover {
+  border-color: var(--xmas-ice);
+}
+
+html[data-season="christmas"] footer {
+  border-top-color: var(--xmas-ice-border);
+  background-image: linear-gradient(180deg, var(--xmas-ice-soft) 0%, transparent 24px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bf-xmas-bulb {
+    animation: none !important;
+    opacity: 0.85;
+  }
+}
+
+@media (max-width: 480px) {
+  .bf-xmas-garland { height: 15px; }
+}

@@ -1,5 +1,12 @@
 # Download website handoff
 
+## Christmas & Winter Ice seasonal theme (2026-12-08)
+
+- Added standalone seasonal Christmas & Winter Ice styling (`christmas-theme.css` + `christmas-theme.js`) to `index.html` (`medium` intensity) and `tutorials/index.html` (`subtle` intensity), preserving all v1.4.7 Build 47 release links, checksums, `noindex` meta tags, and release-first mobile layout.
+- Canvas snow, 6-arm ice crystals, and frost sparkles run on `#bf-snow-canvas` (`z-index: 45`, `pointer-events: none`, strictly below `.site-header` at `50` and `.video-modal` at `90`), adapt dynamically to `data-theme` (`dark`/`light`), pause when `document.hidden` is true, and render a calm static frame under `prefers-reduced-motion: reduce`.
+- To disable after the holiday season, set `SEASONAL_CHRISTMAS_ENABLED = false` in `christmas-theme.js` (or remove the `christmas-theme.*` references).
+- Verification: `node --check christmas-theme.js` passed, `node --test tests/*.test.mjs` passed 5/5 (`download-metadata.test.mjs` + `christmas-theme.test.mjs`), and `git diff --check` passed.
+
 ## Release v1.4.7 metadata refresh (2026-12-08)
 
 - Publishes from `main` on GitHub Pages to `download.bingwaflash.co.ke`.
