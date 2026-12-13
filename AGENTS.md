@@ -3,8 +3,8 @@
 ## Release v1.4.8 metadata refresh (2026-12-13)
 
 - Publishes from `main` on GitHub Pages to `download.bingwaflash.co.ke`.
-- The verified v48 asset is `11,647,279` bytes (`11.1 MB` / `11.1 MiB` rounded to one decimal), SHA-256 `45769b58ec8fd11b40e78dbda3774834dea17c83ca14783e46818421383726fd`, certificate SHA-256 `68c97236e1d977620d48c75c8f40b1c66facfbe6cfe5576e61f0385f94bfb4d9`.
-- `index.html` appends `?build=45769b58ec8fd11b` to both APK installer buttons and displays matching size/checksum. `README.md` documents the exact bytes and hash.
+- The verified v48 asset is `11,647,279` bytes (`11.1 MB` / `11.1 MiB` rounded to one decimal), SHA-256 `00dc2e3952c4dfbab9419bdbf2d8c843e5384d9aa932758bdc4397571ebf6da1`, certificate SHA-256 `68c97236e1d977620d48c75c8f40b1c66facfbe6cfe5576e61f0385f94bfb4d9`.
+- `index.html` appends `?build=00dc2e3952c4dfba` to both APK installer buttons and displays matching size/checksum. `README.md` documents the exact bytes and hash.
 - Run `node --test tests/download-metadata.test.mjs` after touching release metadata.
 - Release notes cover Liquid Glass UI & Studio (frosted glass cards, traveling lens tabs, smoky spectrum wave, Classic/Premium tiers), redesigned Statistics screen, faster/more reliable USSD execution (zero post-recording PENDING delay, CLEANUP_PENDING & timeout ping-pong fixes, orphaned inFlightTxId fix), and paginated Client Management & SiteLink reliability.
 
