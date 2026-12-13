@@ -1,5 +1,13 @@
 # Download website handoff
 
+## Release v1.4.8 metadata refresh (2026-12-13)
+
+- Publishes from `main` on GitHub Pages to `download.bingwaflash.co.ke`.
+- The verified v48 asset is `11,647,279` bytes (`11.1 MB` / `11.1 MiB` rounded to one decimal), SHA-256 `1071f91d58b4f38d3430a8cb43647d654d8e51a27e4c29724f4f10ed3ac2f41d`, certificate SHA-256 `68c97236e1d977620d48c75c8f40b1c66facfbe6cfe5576e61f0385f94bfb4d9`.
+- `index.html` appends `?build=1071f91d58b4f38d` to both APK installer buttons and displays matching size/checksum. `README.md` documents the exact bytes and hash.
+- Run `node --test tests/download-metadata.test.mjs` after touching release metadata.
+- Release notes cover Liquid Glass UI & Studio (frosted glass cards, traveling lens tabs, smoky spectrum wave, Classic/Premium tiers), redesigned Statistics screen, faster/more reliable USSD execution (zero post-recording PENDING delay, CLEANUP_PENDING & timeout ping-pong fixes, orphaned inFlightTxId fix), and paginated Client Management & SiteLink reliability.
+
 ## Christmas & Winter Ice seasonal theme (2026-12-08)
 
 - Added standalone seasonal Christmas & Winter Ice styling (`christmas-theme.css` + `christmas-theme.js`) to `index.html` (`medium` intensity) and `tutorials/index.html` (`subtle` intensity), preserving all v1.4.7 Build 47 release links, checksums, `noindex` meta tags, and release-first mobile layout.
